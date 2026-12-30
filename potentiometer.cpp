@@ -1,5 +1,9 @@
+<<<<<<< HEAD
 
 // potentiometer 
+=======
+// Mango 
+>>>>>>> 1b012982f47a3bb582684cf7a5b4f552204b6644
 #include <servo.h>
 Servo frontrightservo, frontleftservo;
 const int potPin = A0; // Connect the middle pin (wiper) to analog pin A0
