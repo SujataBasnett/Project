@@ -1,4 +1,4 @@
-//Added by Sujata
+//Added by Sujata basnett
 #include <servo.h>
 Servo myservo
 const int potPin = A0; // Connect the middle pin (wiper) to analog pin A0
