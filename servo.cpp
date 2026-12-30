@@ -1,3 +1,5 @@
+// This code is just for trial
+
 #include <Servo.h>
 
 Servo myServo;  // Create a servo object
